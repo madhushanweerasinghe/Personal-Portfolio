@@ -9,7 +9,67 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">\n  <style>\n
+  /* CV section: centered, balanced layout */
+  #cv.cv-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: min(100% - 40px, 1100px);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #cv .contact-card {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding: clamp(32px, 6vw, 64px);
+  }
+
+  #cv .contact-card .eyebrow,
+  #cv .contact-card h2,
+  #cv .contact-card > p:not(.eyebrow) {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #cv .contact-card > p:not(.eyebrow) {
+    max-width: 620px;
+  }
+
+  #cv .cv-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 28px;
+    width: 100%;
+  }
+
+  #cv .cv-actions .btn {
+    margin: 0;
+  }
+
+  @media (max-width: 600px) {
+    #cv.cv-section {
+      width: min(100% - 28px, 1100px);
+    }
+
+    #cv .cv-actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    #cv .cv-actions .btn {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+  </style>
 </head>
 <body>
   <div class="progress" id="progress"></div>
